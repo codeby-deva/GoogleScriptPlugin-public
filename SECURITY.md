@@ -2,7 +2,7 @@
 
 ## Reporting
 
-Open a GitHub issue at https://github.com/codeby-deva/GoogleScriptPlugin/issues for a vulnerability that is not actively exploitable against someone else. Do not include a clasp token, a `client_secret`, or mailbox contents in the report.
+Open a GitHub issue at https://github.com/codeby-deva/GoogleScriptPlugin-public/issues for a vulnerability that is not actively exploitable against someone else. Do not include a clasp token, a `client_secret`, or mailbox contents in the report.
 
 ## How the run stays private
 

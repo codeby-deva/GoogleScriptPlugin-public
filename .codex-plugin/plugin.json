@@ -6,8 +6,8 @@
     "name": "codebydeva",
     "url": "https://github.com/codeby-deva"
   },
-  "homepage": "https://github.com/codeby-deva/GoogleScriptPlugin",
-  "repository": "https://github.com/codeby-deva/GoogleScriptPlugin",
+  "homepage": "https://github.com/codeby-deva/GoogleScriptPlugin-public",
+  "repository": "https://github.com/codeby-deva/GoogleScriptPlugin-public",
   "license": "MIT",
   "keywords": [
     "gmail",
@@ -25,10 +25,10 @@
     "longDescription": "Writes Gmail automations in Google Apps Script, pushes them with clasp, runs them as the script owner through the script's private /dev URL, and checks the result. It needs a clasp login and the free Apps Script API switch. It needs no Google Cloud project and no billing.",
     "developerName": "codebydeva",
     "category": "Productivity",
-    "websiteURL": "https://github.com/codeby-deva/GoogleScriptPlugin",
-    "supportURL": "https://github.com/codeby-deva/GoogleScriptPlugin/issues",
-    "privacyPolicyURL": "https://github.com/codeby-deva/GoogleScriptPlugin/blob/plugintesting/PRIVACY.md",
-    "termsOfServiceURL": "https://github.com/codeby-deva/GoogleScriptPlugin/blob/plugintesting/LICENSE",
+    "websiteURL": "https://github.com/codeby-deva/GoogleScriptPlugin-public",
+    "supportURL": "https://github.com/codeby-deva/GoogleScriptPlugin-public/issues",
+    "privacyPolicyURL": "https://github.com/codeby-deva/GoogleScriptPlugin-public/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/codeby-deva/GoogleScriptPlugin-public/blob/main/LICENSE",
     "brandColor": "#146C43",
     "capabilities": [
       "Read",

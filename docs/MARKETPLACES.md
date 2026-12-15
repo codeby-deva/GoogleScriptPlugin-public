@@ -4,14 +4,14 @@ This file is the manual checklist. Nothing in the repository files a listing, op
 
 Docs below were checked on 14 December 2026. Confirm each form on the day you submit. Where a page gives no fee and no review-time promise, this file says so instead of guessing.
 
-Shared listing URLs, after this branch is on `plugintesting`:
+Shared listing URLs, on the `main` branch:
 
-- Repository: https://github.com/codeby-deva/GoogleScriptPlugin
-- Privacy: https://github.com/codeby-deva/GoogleScriptPlugin/blob/plugintesting/PRIVACY.md
-- License: https://github.com/codeby-deva/GoogleScriptPlugin/blob/plugintesting/LICENSE
-- Support: https://github.com/codeby-deva/GoogleScriptPlugin/issues
+- Repository: https://github.com/codeby-deva/GoogleScriptPlugin-public
+- Privacy: https://github.com/codeby-deva/GoogleScriptPlugin-public/blob/main/PRIVACY.md
+- License: https://github.com/codeby-deva/GoogleScriptPlugin-public/blob/main/LICENSE
+- Support: https://github.com/codeby-deva/GoogleScriptPlugin-public/issues
 
-Turn on GitHub Issues before you use the support URL. If you submit from another branch, change `plugintesting` in the privacy and license URLs, including `privacyPolicyURL` and `termsOfServiceURL` in `.codex-plugin/plugin.json`.
+Turn on GitHub Issues before you use the support URL. If you submit from another branch, change `main` in the privacy and license URLs, including `privacyPolicyURL` and `termsOfServiceURL` in `.codex-plugin/plugin.json`.
 
 The plugin version is `0.3.0` in every manifest.
 
@@ -49,7 +49,7 @@ Docs: https://code.claude.com/docs/en/plugins/publish, https://claude.com/docs/p
 Your own marketplace is already `.claude-plugin/marketplace.json` with `source` `"./"`. People can add it without a directory listing:
 
 ```bash
-claude plugin marketplace add codeby-deva/GoogleScriptPlugin
+claude plugin marketplace add codeby-deva/GoogleScriptPlugin-public
 claude plugin install google-scripts@google-scripts
 ```
 
@@ -59,7 +59,7 @@ Anthropic's directory is a separate portal. Do not open a pull request on `anthr
 
 1. Use a paid Claude plan that can submit (Pro, Max, Ultra, or a Team or Enterprise owner, or an Enterprise role with Directory permission). That is a subscription you already need, not a separate listing fee. The docs do not publish a review-time promise.
 2. Connect the GitHub account that can push this repository at https://claude.ai/directory/manage.
-3. Submit new, choose Plugin bundle, repository `codeby-deva/GoogleScriptPlugin`, plugin path empty (the manifest is at the repo root), branch `plugintesting` or the tag you want followed.
+3. Submit new, choose Plugin bundle, repository `codeby-deva/GoogleScriptPlugin-public`, plugin path empty (the manifest is at the repo root), branch `main` or the tag you want followed.
 4. Run Validate. Fix every finding marked Blocking, push, and validate again. The report is for one commit.
 5. On the data-handling step, answer from `PRIVACY.md`: local clasp login, Google APIs only, no author server, scopes limited as that file says.
 6. Local check, if you have Claude Code: `claude plugin validate . --strict`.
@@ -79,7 +79,7 @@ Docs: https://developers.openai.com/plugins/build/plugins, https://developers.op
 Codex and the ChatGPT desktop app can install this repo without a public directory entry:
 
 ```bash
-codex plugin marketplace add codeby-deva/GoogleScriptPlugin
+codex plugin marketplace add codeby-deva/GoogleScriptPlugin-public
 ```
 
 The repo marketplace is `.agents/plugins/marketplace.json`. OpenAI-specific listing fields are on `.codex-plugin/plugin.json` because this package does not set `extensions.com.openai` in a root `plugin.json`. OpenAI uses that object instead of the Codex file when both exist, and it does not merge them. A root `plugin.json` was left out so Cursor keeps loading `.cursor-plugin/plugin.json`, including rules and the pinned `mcp.json`.
@@ -115,7 +115,7 @@ GitHub App Copilot Extensions were turned off on 10 November 2025. Do not create
 Copilot CLI installs from a marketplace file. This repo adds `.github/plugin/marketplace.json`, which Copilot reads before `.claude-plugin/marketplace.json`. The entry points at the repo root and sets `strict` to false so the existing Claude manifest can load. There is no root `plugin.json`. Copilot would treat a root manifest that declares the Agent Plugins schema as the only manifest, and it would then require `mcp.json` commands to be a bare program or a `./` path. The Cursor launch lines are `${CURSOR_PLUGIN_ROOT}/scripts/...` inside `command`, which that schema rejects. Cursor's own reference says it does not expand `${PLUGIN_ROOT}`.
 
 ```bash
-copilot plugin marketplace add codeby-deva/GoogleScriptPlugin
+copilot plugin marketplace add codeby-deva/GoogleScriptPlugin-public
 copilot plugin install google-scripts@google-scripts
 ```
 
@@ -132,7 +132,7 @@ Docs: https://geminicli.com/docs/extensions/releasing/ and https://geminicli.com
 `gemini-extension.json` is at the repository root. It starts the same two scripts with `bash` and `node`, using `${extensionPath}`. `GEMINI.md` points at the existing skill. Install without a gallery listing:
 
 ```bash
-gemini extensions install https://github.com/codeby-deva/GoogleScriptPlugin
+gemini extensions install https://github.com/codeby-deva/GoogleScriptPlugin-public
 ```
 
 Gallery listing has no submission form and no fee stated on the releasing page.

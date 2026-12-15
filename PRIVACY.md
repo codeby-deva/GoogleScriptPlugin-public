@@ -28,6 +28,6 @@ The plugin does not keep a copy of your mail. Gmail data stays in Google. The cl
 
 ## Contact
 
-Questions about this plugin: https://github.com/codeby-deva/GoogleScriptPlugin/issues
+Questions about this plugin: https://github.com/codeby-deva/GoogleScriptPlugin-public/issues
 
 Google's handling of Gmail and Apps Script data is covered by Google's own policies. This file covers the plugin only.

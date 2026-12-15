@@ -22,14 +22,14 @@ The plugin needs no Google Cloud project, no billing account, and no payment met
 **Claude Code.**
 
 ```bash
-claude plugin marketplace add codeby-deva/GoogleScriptPlugin
+claude plugin marketplace add codeby-deva/GoogleScriptPlugin-public
 claude plugin install google-scripts@google-scripts
 ```
 
 **Codex.**
 
 ```bash
-codex plugin marketplace add codeby-deva/GoogleScriptPlugin
+codex plugin marketplace add codeby-deva/GoogleScriptPlugin-public
 ```
 
 Then install **Google Scripts Plugin** from that marketplace in the Plugins Directory.
@@ -37,14 +37,14 @@ Then install **Google Scripts Plugin** from that marketplace in the Plugins Dire
 **GitHub Copilot CLI.** GitHub App Copilot Extensions are closed. Install this repository as a plugin marketplace:
 
 ```bash
-copilot plugin marketplace add codeby-deva/GoogleScriptPlugin
+copilot plugin marketplace add codeby-deva/GoogleScriptPlugin-public
 copilot plugin install google-scripts@google-scripts
 ```
 
 **Gemini CLI.**
 
 ```bash
-gemini extensions install https://github.com/codeby-deva/GoogleScriptPlugin
+gemini extensions install https://github.com/codeby-deva/GoogleScriptPlugin-public
 ```
 
 Listing steps for each marketplace are in [docs/MARKETPLACES.md](docs/MARKETPLACES.md). Privacy is in [PRIVACY.md](PRIVACY.md). Security notes are in [SECURITY.md](SECURITY.md).

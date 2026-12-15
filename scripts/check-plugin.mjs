@@ -8,7 +8,7 @@ import readline from "node:readline";
 const root = path.resolve(import.meta.dirname, "..");
 const read = (file) => fs.readFileSync(path.join(root, file), "utf8");
 const json = (file) => JSON.parse(read(file));
-const REPO = "https://github.com/codeby-deva/GoogleScriptPlugin";
+const REPO = "https://github.com/codeby-deva/GoogleScriptPlugin-public";
 
 function check(condition, message) {
   if (!condition) throw new Error(message);
@@ -50,8 +50,8 @@ function checkManifests() {
   check(fs.existsSync(path.join(root, "LICENSE")), "LICENSE file");
   check(read("scripts/run-mcp.mjs").includes(`version: "${cursor.version}"`), "run server version matches the manifest");
 
-  const privacy = `${REPO}/blob/plugintesting/PRIVACY.md`;
-  const licenseUrl = `${REPO}/blob/plugintesting/LICENSE`;
+  const privacy = `${REPO}/blob/main/PRIVACY.md`;
+  const licenseUrl = `${REPO}/blob/main/LICENSE`;
   const issues = `${REPO}/issues`;
   const ui = codex.interface;
   check(ui.websiteURL === REPO && ui.supportURL === issues, "codex listing URLs");
