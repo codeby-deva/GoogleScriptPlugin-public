@@ -1,0 +1,17 @@
+.clasp.json
+.clasprc.json
+client_secret.json
+client_secret*.json
+creds.json
+credentials.json
+service-account.json
+service-account*.json
+token.json
+.env
+.env.*
+*.pem
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/

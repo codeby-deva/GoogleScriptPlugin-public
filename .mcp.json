@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "clasp": {
+      "type": "stdio",
+      "command": "${CLAUDE_PLUGIN_ROOT}/scripts/clasp-mcp.sh"
+    },
+    "run": {
+      "type": "stdio",
+      "command": "${CLAUDE_PLUGIN_ROOT}/scripts/run-mcp.sh"
+    }
+  }
+}

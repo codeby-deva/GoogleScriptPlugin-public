@@ -1,0 +1,7 @@
+---
+description: Google Scripts Plugin writes Gmail Apps Script on the V8 runtime.
+globs: appsscript.json,**/*.gs,**/*.js
+alwaysApply: false
+---
+
+The script runtime is V8. Node modules are unavailable inside the script. Mailbox work calls GmailApp.

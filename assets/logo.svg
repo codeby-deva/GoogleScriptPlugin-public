@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Google Scripts Plugin">
+  <rect width="128" height="128" rx="28" fill="#146C43"/>
+  <path d="M48 42 L32 64 L48 86" fill="none" stroke="#F7F3EA" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M80 42 L96 64 L80 86" fill="none" stroke="#F7F3EA" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M72 38 L56 90" fill="none" stroke="#F7F3EA" stroke-width="8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,18 @@
+{
+  "name": "google-scripts",
+  "version": "0.3.0",
+  "description": "Write Gmail automations in Google Apps Script, push them with clasp, run them as the script owner, and check the result. No Cloud project or billing needed.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "clasp": {
+      "command": "bash",
+      "args": ["${extensionPath}/scripts/clasp-mcp.sh"],
+      "cwd": "${extensionPath}"
+    },
+    "run": {
+      "command": "node",
+      "args": ["${extensionPath}/scripts/run-mcp.mjs"],
+      "cwd": "${extensionPath}"
+    }
+  }
+}

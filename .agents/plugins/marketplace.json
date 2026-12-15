@@ -1,0 +1,20 @@
+{
+  "name": "google-scripts",
+  "interface": {
+    "displayName": "Google Scripts Plugin"
+  },
+  "plugins": [
+    {
+      "name": "google-scripts",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

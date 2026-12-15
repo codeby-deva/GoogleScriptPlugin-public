@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "clasp": {
+      "command": "${CURSOR_PLUGIN_ROOT}/scripts/clasp-mcp.sh"
+    },
+    "run": {
+      "command": "${CURSOR_PLUGIN_ROOT}/scripts/run-mcp.sh"
+    }
+  }
+}

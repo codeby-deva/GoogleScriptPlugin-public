@@ -1,0 +1,37 @@
+{
+  "name": "google-scripts",
+  "version": "0.3.0",
+  "owner": {
+    "name": "codebydeva",
+    "url": "https://github.com/codeby-deva"
+  },
+  "description": "Google Apps Script automations for Gmail.",
+  "metadata": {
+    "description": "Google Apps Script automations for Gmail.",
+    "version": "0.3.0"
+  },
+  "plugins": [
+    {
+      "name": "google-scripts",
+      "source": "./",
+      "description": "Write Gmail automations in Google Apps Script, push them with clasp, run them as the script owner, and check the result. No Cloud project or billing needed.",
+      "version": "0.3.0",
+      "author": {
+        "name": "codebydeva",
+        "url": "https://github.com/codeby-deva"
+      },
+      "homepage": "https://github.com/codeby-deva/GoogleScriptPlugin",
+      "repository": "https://github.com/codeby-deva/GoogleScriptPlugin",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "gmail",
+        "email",
+        "google-apps-script",
+        "apps-script",
+        "clasp",
+        "automation"
+      ]
+    }
+  ]
+}
